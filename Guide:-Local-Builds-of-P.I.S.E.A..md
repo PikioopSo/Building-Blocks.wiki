@@ -2,7 +2,7 @@
 
 This guide covers the XAMMP server installer, Netbeans, and Github.  A working knowledge would be good before reading this guide. it isn't meant to be a rigorous explanation of third party technology vendors.  
 
-### -- Desktop/Browser Specs  
+### -- Specs  
 
 At the moment the build is running on a mid-range gaming desktop with the following specs:  
 1. Hardware -    
@@ -12,8 +12,10 @@ At the moment the build is running on a mid-range gaming desktop with the follow
   d. 512gb SSD  
   e. Monitor: Samsung 34 inch 1080 dpi   
 1. Software -  
-  a. Local OS: Fully updated Windows 10
-  b. Browsers: Firefox, Chrome, and Opera.
+  a. Local OS: Fully updated Windows 10  
+  b. Browsers: Firefox, Chrome, and Opera.  
+
+We also will be testing the program out at local library spaces and our own dev laptop that runs on an i5  processor (Our labtop is setup more like a normal work laptop or student labtop). 
 
 ### -- Downloading the necessary installers 
 Before you start downloading, understand their are other installers out there, plus if this is your first time it is probably a good idea to do it manually first so that you can learn while you work on your contribution to Pi Reel. This guide will cover how to install the environment to a removable USB drive or your desktop. 
